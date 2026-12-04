@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "exe": "https://raw.githubusercontent.com/forwardvday/FV/main/PlayLauncher.exe",
+  "sha256": "c1dca16b975916ff1a681d431856c1db33b837e668e23bfbba0ed404e8d973f2",
+  "notes": "12-04 启动器内置补丁包，公开仓库只放启动器"
+}
